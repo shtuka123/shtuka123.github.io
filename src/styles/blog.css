@@ -19,9 +19,28 @@
 .post-content li{margin:8px 0}
 .post-content .thm{margin:24px 0;padding-left:18px;border-left:2px solid #ddd}
 .post-content .thm-label{font-weight:bold}
+.post-content figure{margin:30px 0}
+.post-content figure img{display:block;width:100%;height:auto}
+.post-content figcaption{margin-top:10px;font-size:0.9em;line-height:1.45;font-style:italic;color:#444}
+.post-content blockquote{margin:24px 0;padding-left:18px;border-left:2px solid #ddd}
+.post-content code{font-family:Consolas,'Liberation Mono',monospace;font-size:0.82em}
+.post-content :not(pre)>code{white-space:break-spaces;background:#f3f4f5;padding:0.05em 0.2em}
+.post-content pre{margin:22px 0;padding:14px 16px;overflow-x:auto;line-height:1.5;background:#f6f7f8;color:#202630}
+.post-content pre code{display:block;font-size:0.77em}
+.post-content .token.comment{color:#54606a;font-style:italic}
+.post-content .token.keyword,.post-content .token.boolean{color:#743374}
+.post-content .token.function,.post-content .token.builtin{color:#134d88}
+.post-content .token.string,.post-content .token.number{color:#00635b}
+.post-content .table-scroll{margin:24px 0;overflow-x:auto}
+.post-content table{border-collapse:collapse;width:100%;font-size:0.9em;line-height:1.4;font-variant-numeric:tabular-nums}
+.post-content th,.post-content td{padding:8px 10px;border-bottom:1px solid #ddd;white-space:nowrap}
+.post-content th{border-bottom-color:#999}
+.post-content th:not([align]),.post-content td:not([align]){text-align:left}
+.post-content .math-wide{display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle}
 .math-block{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:4px 0}
 mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:4px 0}
 .post-content mjx-container{font-size:calc(1em + 2px)!important}
+.post-content mjx-assistive-mml{max-width:100%}
 .post-content .qed{text-align:right}
 @media(max-width:700px){
   .home-blog .teaching-hint{display:block;margin:12px 0 0}

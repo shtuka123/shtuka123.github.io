@@ -25,7 +25,7 @@ export const research: ResearchItem[] = [
     venue: 'Preprint',
     links: [
       { name: '[pdf]', url: '/papers/gaga.pdf' },
-      { name: '[hexagon]', url: 'https://hexagonmath.org/2611.00363v1' }
+      { name: '[hexagon]', url: 'https://hexagonmath.org/2611.00363v2' }
     ]
   }
 ];
