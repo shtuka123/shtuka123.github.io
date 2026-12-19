@@ -1,7 +1,7 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import TagList from './TagList.astro';
-import { longDate } from '../lib/format';
+import { longDate, plainTitle } from '../lib/format';
 import '../styles/blog.css';
 
 interface Props {
@@ -12,7 +12,7 @@ const abstract = post.data.abstract || post.data.description;
 ---
 <article class="blog-entry">
   <details>
-    <summary>{post.data.title}</summary>
+    <summary aria-label={plainTitle(post.data.title)}>{post.data.title}</summary>
     <div class="blog-entry-abstract">
       {abstract && <p><strong>Abstract.</strong> {abstract}</p>}
     </div>

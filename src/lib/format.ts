@@ -1,3 +1,8 @@
+// Browser tabs and RSS readers don't typeset inline MathJax.
+export function plainTitle(title: string): string {
+  return title.replace(/\$([^$\n]+)\$/g, '$1');
+}
+
 export function longDate(date: Date): string {
   return new Intl.DateTimeFormat('en-US', {
     month: 'long',

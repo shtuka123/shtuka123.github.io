@@ -36,8 +36,9 @@
 .post-content th,.post-content td{padding:8px 10px;border-bottom:1px solid #ddd;white-space:nowrap}
 .post-content th{border-bottom-color:#999}
 .post-content th:not([align]),.post-content td:not([align]){text-align:left}
-.post-content .math-wide{display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle}
+.post-content .math-wide{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle}
 .math-block{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:4px 0}
+.post-content .math-block img{display:block;margin:12px auto;max-width:100%;height:auto}
 mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:4px 0}
 .post-content mjx-container{font-size:calc(1em + 2px)!important}
 .post-content mjx-assistive-mml{max-width:100%}
